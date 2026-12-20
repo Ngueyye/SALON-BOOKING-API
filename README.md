@@ -37,7 +37,7 @@ A backend REST API that lets clients book nail and lash appointments online and 
 ### Installation
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/salon-booking-api.git
+git clone https://github.com/Ngueyye/salon-booking-api.git
 cd salon-booking-api
 npm install
 npm run dev
